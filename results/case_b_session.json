@@ -1,0 +1,140 @@
+{
+    "session_id": "session_20261216184832981945",
+    "scene_id": "B",
+    "scene": {
+        "id": "B",
+        "bounds": {
+            "min": [
+                0,
+                0,
+                0
+            ],
+            "max": [
+                10,
+                10,
+                10
+            ]
+        },
+        "start": [
+            1,
+            5,
+            2
+        ],
+        "goal": [
+            9,
+            5,
+            2
+        ],
+        "max_altitude": 3.0,
+        "max_distance": 30,
+        "clearance": 0.5,
+        "obstacles": [
+            {
+                "id": "O1",
+                "min": [
+                    4,
+                    3,
+                    0
+                ],
+                "max": [
+                    6,
+                    7,
+                    5
+                ]
+            },
+            {
+                "id": "O2",
+                "min": [
+                    4,
+                    0,
+                    0
+                ],
+                "max": [
+                    6,
+                    2,
+                    9
+                ]
+            }
+        ],
+        "preference": "clearance"
+    },
+    "constraints": {
+        "max_altitude": 3.0,
+        "max_distance": 30,
+        "clearance": 0.5
+    },
+    "previous_routes": [
+        {
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    8.0,
+                    2
+                ],
+                [
+                    7.0,
+                    8.0,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length": 11.21110255092798,
+            "clearance": 1.0,
+            "waypoint_count": 4
+        },
+        {
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    2.0,
+                    2
+                ],
+                [
+                    3.5,
+                    2.5,
+                    2.0
+                ],
+                [
+                    6.5,
+                    2.5,
+                    2.0
+                ],
+                [
+                    7.0,
+                    2.0,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length": 11.625316113301073,
+            "clearance": 0.5,
+            "waypoint_count": 6
+        }
+    ],
+    "request_history": [
+        "Find three valid routes with maximum altitude 4 meters and recommend the route with maximum clearance.",
+        "Find three valid routes with maximum altitude 4 meters and recommend the route with maximum clearance.",
+        "Find two valid routes with maximum altitude 3 meters and recommend the route with maximum clearance.",
+        "Find two valid routes with maximum altitude 3 meters and recommend the route with maximum clearance.",
+        "Find two valid routes with maximum altitude 8 meters and recommend the route with maximum clearance.",
+        "Find three valid routes with maximum altitude 4 meters and recommend the route with maximum clearance."
+    ]
+}

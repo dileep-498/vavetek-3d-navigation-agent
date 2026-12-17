@@ -1,0 +1,172 @@
+{
+    "session_id": "session_20261217092230405565",
+    "scene_id": "A",
+    "scene": {
+        "id": "A",
+        "bounds": {
+            "min": [
+                0,
+                0,
+                0
+            ],
+            "max": [
+                10,
+                10,
+                10
+            ]
+        },
+        "start": [
+            1,
+            5,
+            2
+        ],
+        "goal": [
+            9,
+            5,
+            2
+        ],
+        "max_altitude": 9,
+        "max_distance": 30,
+        "clearance": 0.5,
+        "obstacles": [
+            {
+                "id": "O1",
+                "min": [
+                    4,
+                    3,
+                    0
+                ],
+                "max": [
+                    6,
+                    7,
+                    5
+                ]
+            }
+        ],
+        "preference": "clearance"
+    },
+    "constraints": {
+        "max_altitude": 9,
+        "max_distance": 30,
+        "clearance": 0.5
+    },
+    "previous_routes": [
+        {
+            "id": "route_1",
+            "rank": 1,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    9.5,
+                    2
+                ],
+                [
+                    7.0,
+                    9.5,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 13.848857801796104,
+            "min_clearance_m": 1.929157713753876,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        },
+        {
+            "id": "route_2",
+            "rank": 2,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    2.0,
+                    2
+                ],
+                [
+                    7.0,
+                    2.0,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 11.21110255092798,
+            "min_clearance_m": 1.0,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        },
+        {
+            "id": "route_3",
+            "rank": 3,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    8.0,
+                    2
+                ],
+                [
+                    7.0,
+                    8.0,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 11.21110255092798,
+            "min_clearance_m": 1.0,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        }
+    ],
+    "request_history": [
+        "Find three valid routes.",
+        "Find three valid routes.",
+        "Find three valid routes and recommend the route with maximum clearance.",
+        "Find three valid routes and recommend the route with maximum clearance."
+    ]
+}

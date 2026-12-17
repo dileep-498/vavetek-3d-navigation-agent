@@ -1,0 +1,71 @@
+{
+    "session_id": "session_20261217111346856174",
+    "scene_id": "B",
+    "scene": {
+        "id": "B",
+        "bounds": {
+            "min": [
+                0,
+                0,
+                0
+            ],
+            "max": [
+                10,
+                10,
+                10
+            ]
+        },
+        "start": [
+            1,
+            5,
+            2
+        ],
+        "goal": [
+            9,
+            5,
+            2
+        ],
+        "max_altitude": 3,
+        "max_distance": 30,
+        "clearance": 0.8,
+        "obstacles": [
+            {
+                "id": "O1",
+                "min": [
+                    4,
+                    3,
+                    0
+                ],
+                "max": [
+                    6,
+                    7,
+                    5
+                ]
+            },
+            {
+                "id": "O2",
+                "min": [
+                    4,
+                    0,
+                    0
+                ],
+                "max": [
+                    6,
+                    2,
+                    9
+                ]
+            }
+        ],
+        "preference": "shortest"
+    },
+    "constraints": {
+        "max_altitude": 3,
+        "max_distance": 30,
+        "clearance": 0.8
+    },
+    "previous_routes": [],
+    "request_history": [
+        "Replan with maximum altitude 3m and clearance 0.8m.",
+        "Try relaxing the altitude and clearance."
+    ]
+}

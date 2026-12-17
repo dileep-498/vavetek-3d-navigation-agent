@@ -1,0 +1,363 @@
+{
+    "schema_version": "1.0",
+    "scene_id": "A",
+    "request": "Find three valid routes and recommend the route with maximum clearance.",
+    "status": "ok",
+    "preference": "clearance",
+    "constraints_applied": {
+        "start": [
+            1,
+            5,
+            2
+        ],
+        "goal": [
+            9,
+            5,
+            2
+        ],
+        "max_altitude": 9,
+        "max_distance": 30,
+        "clearance": 0.5,
+        "obstacle_ids": [
+            "O1"
+        ]
+    },
+    "routes": [
+        {
+            "id": "route_1",
+            "rank": 1,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    9.5,
+                    2
+                ],
+                [
+                    7.0,
+                    9.5,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 13.848857801796104,
+            "min_clearance_m": 1.929157713753876,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        },
+        {
+            "id": "route_2",
+            "rank": 2,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    2.0,
+                    2
+                ],
+                [
+                    7.0,
+                    2.0,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 11.21110255092798,
+            "min_clearance_m": 1.0,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        },
+        {
+            "id": "route_3",
+            "rank": 3,
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    3.0,
+                    8.0,
+                    2
+                ],
+                [
+                    7.0,
+                    8.0,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length_m": 11.21110255092798,
+            "min_clearance_m": 1.0,
+            "validation": {
+                "status": "valid",
+                "checks": {
+                    "obstacle_clearance": true,
+                    "bounds": true,
+                    "altitude": true,
+                    "distance": true
+                }
+            }
+        }
+    ],
+    "recommended_route_id": "route_1",
+    "attempts": 5,
+    "max_attempts": 12,
+    "explanation": "Generated 3 valid distinct routes out of 3 requested. Route 1 is recommended because it has the maximum clearance of 1.929 units. Its length is 13.849 units.",
+    "feasibility": {
+        "infeasible": false,
+        "reason": "No complete separating wall was detected."
+    },
+    "tool_history": [
+        {
+            "step": 1,
+            "tool": "prove_infeasible",
+            "arguments": {},
+            "retry_count": 0,
+            "result": {
+                "infeasible": false,
+                "reason": "No complete separating wall was detected."
+            }
+        },
+        {
+            "step": 2,
+            "tool": "generate_routes",
+            "arguments": {
+                "number_of_routes": 3
+            },
+            "retry_count": 0,
+            "result": {
+                "generated_count": 3,
+                "routes": [
+                    {
+                        "waypoints": [
+                            [
+                                1,
+                                5,
+                                2
+                            ],
+                            [
+                                3.0,
+                                9.5,
+                                2
+                            ],
+                            [
+                                7.0,
+                                9.5,
+                                2
+                            ],
+                            [
+                                9,
+                                5,
+                                2
+                            ]
+                        ],
+                        "length": 13.848857801796104,
+                        "clearance": 1.929157713753876,
+                        "waypoint_count": 4
+                    },
+                    {
+                        "waypoints": [
+                            [
+                                1,
+                                5,
+                                2
+                            ],
+                            [
+                                3.0,
+                                2.0,
+                                2
+                            ],
+                            [
+                                7.0,
+                                2.0,
+                                2
+                            ],
+                            [
+                                9,
+                                5,
+                                2
+                            ]
+                        ],
+                        "length": 11.21110255092798,
+                        "clearance": 1.0,
+                        "waypoint_count": 4
+                    },
+                    {
+                        "waypoints": [
+                            [
+                                1,
+                                5,
+                                2
+                            ],
+                            [
+                                3.0,
+                                8.0,
+                                2
+                            ],
+                            [
+                                7.0,
+                                8.0,
+                                2
+                            ],
+                            [
+                                9,
+                                5,
+                                2
+                            ]
+                        ],
+                        "length": 11.21110255092798,
+                        "clearance": 1.0,
+                        "waypoint_count": 4
+                    }
+                ],
+                "planning_attempts": 5,
+                "planning_attempt_limit": 12
+            }
+        },
+        {
+            "step": 3,
+            "tool": "validate_routes",
+            "arguments": {},
+            "retry_count": 0,
+            "result": {
+                "valid_count": 3,
+                "valid_routes": [
+                    {
+                        "waypoints": [
+                            [
+                                1,
+                                5,
+                                2
+                            ],
+                            [
+                                3.0,
+                                9.5,
+                                2
+                            ],
+                            [
+                                7.0,
+                                9.5,
+                                2
+                            ],
+                            [
+                                9,
+                                5,
+                                2
+                            ]
+                        ],
+                        "length": 13.848857801796104,
+                        "clearance": 1.929157713753876,
+                        "waypoint_count": 4
+                    },
+                    {
+                        "waypoints": [
+                            [
+                                1,
+                                5,
+                                2
+                            ],
+                            [
+                                3.0,
+                                2.0,
+                                2
+                            ],
+                            [
+                                7.0,
+                                2.0,
+                                2
+                            ],
+                            [
+                                9,
+                                5,
+                                2
+                            ]
+                        ],
+                        "length": 11.21110255092798,
+                        "clearance": 1.0,
+                        "waypoint_count": 4
+                    },
+                    {
+                        "waypoints": [
+                            [
+                                1,
+                                5,
+                                2
+                            ],
+                            [
+                                3.0,
+                                8.0,
+                                2
+                            ],
+                            [
+                                7.0,
+                                8.0,
+                                2
+                            ],
+                            [
+                                9,
+                                5,
+                                2
+                            ]
+                        ],
+                        "length": 11.21110255092798,
+                        "clearance": 1.0,
+                        "waypoint_count": 4
+                    }
+                ],
+                "validation_results": [
+                    {
+                        "valid": true,
+                        "errors": [],
+                        "length": 13.848857801796104
+                    },
+                    {
+                        "valid": true,
+                        "errors": [],
+                        "length": 11.21110255092798
+                    },
+                    {
+                        "valid": true,
+                        "errors": [],
+                        "length": 11.21110255092798
+                    }
+                ]
+            }
+        }
+    ]
+}

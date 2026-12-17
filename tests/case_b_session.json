@@ -1,0 +1,146 @@
+{
+    "session_id": "session_20261217111245998252",
+    "scene_id": "B",
+    "scene": {
+        "id": "B",
+        "bounds": {
+            "min": [
+                0,
+                0,
+                0
+            ],
+            "max": [
+                10,
+                10,
+                10
+            ]
+        },
+        "start": [
+            1,
+            5,
+            2
+        ],
+        "goal": [
+            9,
+            5,
+            2
+        ],
+        "max_altitude": 3,
+        "max_distance": 30,
+        "clearance": 0.8,
+        "obstacles": [
+            {
+                "id": "O1",
+                "min": [
+                    4,
+                    3,
+                    0
+                ],
+                "max": [
+                    6,
+                    7,
+                    5
+                ]
+            },
+            {
+                "id": "O2",
+                "min": [
+                    4,
+                    0,
+                    0
+                ],
+                "max": [
+                    6,
+                    2,
+                    9
+                ]
+            }
+        ],
+        "preference": "shortest"
+    },
+    "constraints": {
+        "max_altitude": 3,
+        "max_distance": 30,
+        "clearance": 0.8
+    },
+    "previous_routes": [
+        {
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    2.7,
+                    9.8,
+                    2
+                ],
+                [
+                    7.3,
+                    9.8,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length": 14.784301645179212,
+            "clearance": 2.160187390994433,
+            "waypoint_count": 4
+        },
+        {
+            "waypoints": [
+                [
+                    1,
+                    5,
+                    2
+                ],
+                [
+                    2.7,
+                    1.7000000000000002,
+                    2
+                ],
+                [
+                    3.0,
+                    7.5,
+                    2.0
+                ],
+                [
+                    4.0,
+                    8.0,
+                    2.0
+                ],
+                [
+                    6.5,
+                    8.0,
+                    2.0
+                ],
+                [
+                    7.0,
+                    7.0,
+                    2.0
+                ],
+                [
+                    7.3,
+                    1.7000000000000002,
+                    2
+                ],
+                [
+                    9,
+                    5,
+                    2
+                ]
+            ],
+            "length": 23.276589669095465,
+            "clearance": 0.8944271909999156,
+            "waypoint_count": 8
+        }
+    ],
+    "request_history": [
+        "Replan with maximum altitude 3m and clearance 0.8m.",
+        "Try increasing altitude to 8m and reducing clearance to 0.2m."
+    ]
+}

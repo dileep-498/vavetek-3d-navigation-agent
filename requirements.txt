@@ -1,0 +1,15 @@
+
+# Default provider: Ollama
+LLM_PROVIDER=ollama
+
+# Ollama configuration
+LLM_BASE_URL=http://localhost:11434
+LLM_MODEL=qwen2.5:1.5b
+LLM_API_KEY=
+
+# OpenAI-compatible configuration
+# Change LLM_PROVIDER to openai when using an API key
+OPENAI_BASE_URL=https://api.openai.com/v1
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4.1-mini
+

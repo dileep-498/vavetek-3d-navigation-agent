@@ -1,0 +1,172 @@
+{
+    "generated_at": "2026-12-17T12:37:35.527644+00:00",
+    "source": "Recorded scenario result files",
+    "scenarios": [
+        {
+            "result_file": "result_A.json",
+            "scene_id": "A",
+            "status": "ok",
+            "requested_routes": null,
+            "generated_routes": 3,
+            "planning_attempts": 5,
+            "max_attempts": 12,
+            "recommended_route_id": "route_1",
+            "tool_calls": [
+                {
+                    "step": 1,
+                    "tool": "prove_infeasible",
+                    "arguments": {},
+                    "retry_count": 0
+                },
+                {
+                    "step": 2,
+                    "tool": "generate_routes",
+                    "arguments": {
+                        "number_of_routes": 3
+                    },
+                    "retry_count": 0
+                },
+                {
+                    "step": 3,
+                    "tool": "validate_routes",
+                    "arguments": {},
+                    "retry_count": 0
+                }
+            ],
+            "validation_outcomes": [
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 11.21110255092798
+                },
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 11.21110255092798
+                },
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 12.94427190999916
+                }
+            ]
+        },
+        {
+            "result_file": "result_B.json",
+            "scene_id": "B",
+            "status": "ok",
+            "requested_routes": null,
+            "generated_routes": 3,
+            "planning_attempts": 9,
+            "max_attempts": 12,
+            "recommended_route_id": "route_1",
+            "tool_calls": [
+                {
+                    "step": 1,
+                    "tool": "prove_infeasible",
+                    "arguments": {},
+                    "retry_count": 0
+                },
+                {
+                    "step": 2,
+                    "tool": "generate_routes",
+                    "arguments": {
+                        "number_of_routes": 3
+                    },
+                    "retry_count": 0
+                },
+                {
+                    "step": 3,
+                    "tool": "validate_routes",
+                    "arguments": {},
+                    "retry_count": 0
+                }
+            ],
+            "validation_outcomes": [
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 13.848857801796104
+                },
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 11.21110255092798
+                },
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 11.625316113301073
+                }
+            ]
+        },
+        {
+            "result_file": "result_B_clearance.json",
+            "scene_id": "B",
+            "status": "ok",
+            "requested_routes": null,
+            "generated_routes": 3,
+            "planning_attempts": 1,
+            "max_attempts": 12,
+            "recommended_route_id": "route_1",
+            "tool_calls": [
+                {
+                    "step": 1,
+                    "tool": "prove_infeasible",
+                    "arguments": {},
+                    "retry_count": 0
+                },
+                {
+                    "step": 2,
+                    "tool": "generate_routes",
+                    "arguments": {
+                        "number_of_routes": 3
+                    },
+                    "retry_count": 0
+                },
+                {
+                    "step": 3,
+                    "tool": "validate_routes",
+                    "arguments": {},
+                    "retry_count": 0
+                }
+            ],
+            "validation_outcomes": [
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 13.848857801796104
+                },
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 11.21110255092798
+                },
+                {
+                    "valid": true,
+                    "errors": [],
+                    "length": 11.625316113301073
+                }
+            ]
+        },
+        {
+            "result_file": "result_C.json",
+            "scene_id": "C",
+            "status": "infeasible",
+            "requested_routes": null,
+            "generated_routes": 0,
+            "planning_attempts": 0,
+            "max_attempts": 12,
+            "recommended_route_id": null,
+            "tool_calls": [
+                {
+                    "step": 1,
+                    "tool": "prove_infeasible",
+                    "arguments": {},
+                    "retry_count": 0
+                }
+            ],
+            "validation_outcomes": []
+        }
+    ]
+}
